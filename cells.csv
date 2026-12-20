@@ -1,0 +1,13 @@
+source,key,metric,value,unit
+p2:A1,A,dose,0,mg/L
+p2:A2,A,dose,0.00,mg/L
+p2:A3,B,dose,1.2E3,µg/L
+p2:A4,C,dose,ND,mg/L
+p2:A5,D,dose,-999,mg/L
+p2:A6,E,dose,11,mg/L
+p2:A7,F,dose,1,mg/L
+p2:A8,F,dose,2,mg/L
+p2:A9,G,dose,<0.1,mg/L
+p2:A10,H,dose,2,MG/L
+p2:A11,I,n,2.5,count
+p2:A12,J,dose,,mg/L

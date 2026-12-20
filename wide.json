@@ -1,0 +1,24 @@
+{
+  "layout": {
+    "table": "synthetic-S1",
+    "id": "record",
+    "keys": ["arm", "time"],
+    "aliases": {"arm": {"0007 ": "0007"}},
+    "measurements": [
+      {"value":"rate", "metric":"percent", "unit_column":"unit"},
+      {"value":"n", "metric":"size", "unit":"count"}
+    ]
+  },
+  "metrics": {
+    "percent": {
+      "ref":"synthetic-S1 / rate",
+      "target":"%", "units":{"ratio":["100","0"],"%":["1","0"]},
+      "decimal":",", "codes":{"-999":"sentinel"}, "numeric_codes":true,
+      "min":"0", "max":"100"
+    },
+    "size": {
+      "ref":"synthetic-S1 / n",
+      "target":"count", "units":{"count":["1","0"]}, "integer":true, "min":"0"
+    }
+  }
+}

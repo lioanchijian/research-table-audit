@@ -1,0 +1,4 @@
+{"metrics":{
+"dose":{"target":"mg/L","units":{"mg/L":["1","0"],"μg/L":["0.001","0"]},"min":"0","max":"10","codes":{"ND":"nondetect","-999":"sentinel","":"missing"}},
+"n":{"target":"count","units":{"count":["1","0"]},"integer":true,"min":"0"}
+}}
